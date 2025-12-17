@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>前端抽奖转盘系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 标题区 -->
+        <header class="header">
+            <h1>抽奖转盘系统</h1>
+        </header>
+
+        <!-- 转盘区 -->
+        <div class="wheel-section">
+            <div class="wheel-container">
+                <div class="wheel" id="wheel">
+                    <!-- 扇形区域和文字将通过JS动态生成 -->
+                </div>
+                <div class="pointer"></div>
+            </div>
+        </div>
+
+        <!-- 结果提示区 (弹窗方式实现，这里仅作为DOM占位或通过JS alert实现，但为了美观可以做一个自定义弹窗) -->
+        <div id="result-modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <p id="result-text"></p>
+                <button id="confirm-btn">确定</button>
+            </div>
+        </div>
+
+        <!-- 配置区 -->
+        <div class="config-section">
+            <div class="config-header">
+                <h2>奖品与概率配置</h2>
+                <button id="reset-btn" class="reset-btn">重置</button>
+            </div>
+            
+            <div class="config-form" id="config-form">
+                <!-- 配置项将通过JS动态生成，或预写5行 -->
+            </div>
+            
+            <div class="error-msg" id="error-msg"></div>
+        </div>
+
+        <!-- 操作区 -->
+        <div class="action-section">
+            <button id="start-btn" class="start-btn">开始抽奖</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
